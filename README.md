@@ -1,6 +1,6 @@
 # Zakir Tools — Free Online Tools
 
-24 free browser-based tools. No sign-up, no install, no payment — everything runs in your browser.
+30 free browser-based tools. No sign-up, no install, no payment — everything runs in your browser.
 
 ## 🌐 Websites
 
@@ -15,6 +15,7 @@
 - [GPA Calculator](https://zakirtools.com/gpa-calculator)
 - [Loan Calculator](https://zakirtools.com/loan-calculator)
 - [Percentage Calculator](https://zakirtools.com/percentage-calculator)
+- [Love Calculator](https://zakirtools.com/love-calculator)
 
 ## 🔄 Converters
 
@@ -24,6 +25,7 @@
 - [Image Converter](https://zakirtools.com/image-converter)
 - [JSON Formatter](https://zakirtools.com/json-formatter)
 - [Unit Converter](https://zakirtools.com/unit-converter)
+- [HEIC to JPG Converter](https://zakirtools.com/heic-to-jpg-converter)
 
 ## ✨ Generators
 
@@ -38,6 +40,7 @@
 - [Compress PDF](https://zakirtools.com/compress-pdf)
 - [Merge PDF](https://zakirtools.com/merge-pdf)
 - [PDF to Word](https://zakirtools.com/pdf-to-word)
+- [JPG to PDF](https://zakirtools.com/jpg-to-pdf)
 
 ## 🖼️ Image Tools
 
@@ -49,6 +52,12 @@
 
 - [Text Checker](https://zakirtools.com/text-checker)
 - [Word Counter](https://zakirtools.com/word-counter)
+
+## 🛠️ More Tools
+
+- [YouTube Thumbnail Downloader](https://zakirtools.com/youtube-thumbnail-downloader)
+- [Password Strength Checker](https://zakirtools.com/password-strength-checker)
+- [Wheel Spinner](https://zakirtools.com/wheel-spinner)
 
 ## About
 
